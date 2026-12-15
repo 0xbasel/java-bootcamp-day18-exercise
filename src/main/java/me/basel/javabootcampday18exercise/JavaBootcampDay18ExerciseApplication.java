@@ -9,4 +9,5 @@ public class JavaBootcampDay18ExerciseApplication {
     public static void main(String[] args) {
         SpringApplication.run(JavaBootcampDay18ExerciseApplication.class, args);
     }
+
 }
